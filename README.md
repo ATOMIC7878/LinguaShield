@@ -1,5 +1,7 @@
 # LinguaShield
 
+<img src="project-motion.gif" width="920" alt="A waveform passes through an evidence scan." />
+
 LinguaShield is a multilingual, multimodal investigation platform designed to help users examine potentially suspicious communication. It brings several analysis capabilities into one workflow and presents findings to support human investigation; it does not guarantee that every scam or synthetic voice will be detected.
 
 ## Key Modules
